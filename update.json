@@ -1,0 +1,23 @@
+{
+  "versionCode": 10,
+  "versionName": "2.0.0",
+  "releaseNotes": "New glow design · Easy Settings grid · Parental control and favourites · Category search and animations",
+  "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.0/veo-player-2.0.0.apk",
+  "isMandatory": false,
+  "veo": {
+    "latestVersionCode": 10,
+    "latestVersionName": "2.0.0",
+    "minSupportedVersionCode": 0,
+    "mandatory": false,
+    "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.0/veo-player-2.0.0.apk",
+    "sha256": "c04c7623aa2a2752ab79ddf94d6d13195d82691c85d27277123d479b8882273e",
+    "sizeBytes": 3776611,
+    "changelog": [
+      "New glow design",
+      "Easy Settings grid",
+      "Parental control and favourites",
+      "Category search and animations"
+    ],
+    "releasedAt": "2026-12-20"
+  }
+}
