@@ -1,22 +1,20 @@
 {
-  "versionCode": 10,
-  "versionName": "2.0.0",
-  "releaseNotes": "New glow design · Easy Settings grid · Parental control and favourites · Category search and animations",
-  "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.0/veo-player-2.0.0.apk",
+  "versionCode": 11,
+  "versionName": "2.0.1",
+  "releaseNotes": "Logo and subscription date now fit on phones held sideways · Works with large text settings",
+  "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.1/veo-player-2.0.1.apk",
   "isMandatory": false,
   "veo": {
-    "latestVersionCode": 10,
-    "latestVersionName": "2.0.0",
+    "latestVersionCode": 11,
+    "latestVersionName": "2.0.1",
     "minSupportedVersionCode": 0,
     "mandatory": false,
-    "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.0/veo-player-2.0.0.apk",
-    "sha256": "c04c7623aa2a2752ab79ddf94d6d13195d82691c85d27277123d479b8882273e",
+    "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.1/veo-player-2.0.1.apk",
+    "sha256": "bcc9c1fe2ad18a1619aa394340e9d92571821e6abadf2519cc993dc3340016f2",
     "sizeBytes": 3776611,
     "changelog": [
-      "New glow design",
-      "Easy Settings grid",
-      "Parental control and favourites",
-      "Category search and animations"
+      "Logo and subscription date now fit on phones held sideways",
+      "Works with large text settings"
     ],
     "releasedAt": "2026-12-20"
   }
