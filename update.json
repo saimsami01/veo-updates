@@ -1,21 +1,21 @@
 {
-  "versionCode": 13,
-  "versionName": "2.0.3",
-  "releaseNotes": "Faster and smoother menus · Lighter on older TV sticks · No more sounds when changing tabs",
-  "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.3/veo-player-2.0.3.apk",
+  "versionCode": 14,
+  "versionName": "2.0.4",
+  "releaseNotes": "Crystal clear new look · New movie picks on Home every day · Search only looks in the tab you're in",
+  "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.4/veo-player-2.0.4.apk",
   "isMandatory": false,
   "veo": {
-    "latestVersionCode": 13,
-    "latestVersionName": "2.0.3",
+    "latestVersionCode": 14,
+    "latestVersionName": "2.0.4",
     "minSupportedVersionCode": 0,
     "mandatory": false,
-    "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.3/veo-player-2.0.3.apk",
-    "sha256": "b08bd5b792eac39008db2406a679d8767855906ebe7abf910ffaa7a07695a640",
+    "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.4/veo-player-2.0.4.apk",
+    "sha256": "ac9a28c06658bb274c791ab27db7416f46d71ad9b5fa64db20b07f4c899d95c2",
     "sizeBytes": 3919659,
     "changelog": [
-      "Faster and smoother menus",
-      "Lighter on older TV sticks",
-      "No more sounds when changing tabs"
+      "Crystal clear new look",
+      "New movie picks on Home every day",
+      "Search only looks in the tab you're in"
     ],
     "releasedAt": "2026-12-24"
   }
