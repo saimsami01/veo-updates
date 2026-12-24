@@ -1,20 +1,22 @@
 {
-  "versionCode": 12,
-  "versionName": "2.0.2",
-  "releaseNotes": "New VEO app icon and TV banner",
-  "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.2/veo-player-2.0.2.apk",
+  "versionCode": 13,
+  "versionName": "2.0.3",
+  "releaseNotes": "Faster and smoother menus · Lighter on older TV sticks · No more sounds when changing tabs",
+  "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.3/veo-player-2.0.3.apk",
   "isMandatory": false,
   "veo": {
-    "latestVersionCode": 12,
-    "latestVersionName": "2.0.2",
+    "latestVersionCode": 13,
+    "latestVersionName": "2.0.3",
     "minSupportedVersionCode": 0,
     "mandatory": false,
-    "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.2/veo-player-2.0.2.apk",
-    "sha256": "149dc6bf7fd11f59cdc004f243f1ccc81a8c3d90b1d208f7988ca362287f4d5b",
-    "sizeBytes": 3903275,
+    "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.3/veo-player-2.0.3.apk",
+    "sha256": "b08bd5b792eac39008db2406a679d8767855906ebe7abf910ffaa7a07695a640",
+    "sizeBytes": 3919659,
     "changelog": [
-      "New VEO app icon and TV banner"
+      "Faster and smoother menus",
+      "Lighter on older TV sticks",
+      "No more sounds when changing tabs"
     ],
-    "releasedAt": "2026-12-20"
+    "releasedAt": "2026-12-24"
   }
 }
