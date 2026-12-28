@@ -1,22 +1,24 @@
 {
-  "versionCode": 14,
-  "versionName": "2.0.4",
-  "releaseNotes": "Crystal clear new look · New movie picks on Home every day · Search only looks in the tab you're in",
-  "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.4/veo-player-2.0.4.apk",
+  "versionCode": 16,
+  "versionName": "2.0.6",
+  "releaseNotes": "Much faster playlist loading and search · New TV Guide tab · Channels come back by themselves when a stream stops · Smaller, easier login page · TV view now fits phone screens",
+  "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.6/veo-player-2.0.6.apk",
   "isMandatory": false,
   "veo": {
-    "latestVersionCode": 14,
-    "latestVersionName": "2.0.4",
+    "latestVersionCode": 16,
+    "latestVersionName": "2.0.6",
     "minSupportedVersionCode": 0,
     "mandatory": false,
-    "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.4/veo-player-2.0.4.apk",
-    "sha256": "ac9a28c06658bb274c791ab27db7416f46d71ad9b5fa64db20b07f4c899d95c2",
-    "sizeBytes": 3919659,
+    "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.6/veo-player-2.0.6.apk",
+    "sha256": "f052059b0ac15100b70bb7b3348243531b37672f8a1b4bec7a4b532674767749",
+    "sizeBytes": 3952427,
     "changelog": [
-      "Crystal clear new look",
-      "New movie picks on Home every day",
-      "Search only looks in the tab you're in"
+      "Much faster playlist loading and search",
+      "New TV Guide tab",
+      "Channels come back by themselves when a stream stops",
+      "Smaller, easier login page",
+      "TV view now fits phone screens"
     ],
-    "releasedAt": "2026-12-24"
+    "releasedAt": "2026-12-28"
   }
 }
