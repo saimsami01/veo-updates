@@ -1,24 +1,22 @@
 {
-  "versionCode": 16,
-  "versionName": "2.0.6",
-  "releaseNotes": "Much faster playlist loading and search · New TV Guide tab · Channels come back by themselves when a stream stops · Smaller, easier login page · TV view now fits phone screens",
-  "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.6/veo-player-2.0.6.apk",
+  "versionCode": 17,
+  "versionName": "2.0.7",
+  "releaseNotes": "Channels now play in a small window, with their TV guide below · New TV Guide design with a day picker · Clear message when a channel isn't working",
+  "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.7/veo-player-2.0.7.apk",
   "isMandatory": false,
   "veo": {
-    "latestVersionCode": 16,
-    "latestVersionName": "2.0.6",
+    "latestVersionCode": 17,
+    "latestVersionName": "2.0.7",
     "minSupportedVersionCode": 0,
     "mandatory": false,
-    "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.6/veo-player-2.0.6.apk",
-    "sha256": "f052059b0ac15100b70bb7b3348243531b37672f8a1b4bec7a4b532674767749",
-    "sizeBytes": 3952427,
+    "apkUrl": "https://github.com/saimsami01/veo-updates/releases/download/v2.0.7/veo-player-2.0.7.apk",
+    "sha256": "b73f09cfe4b17de8de042b9ebdd5d6e1221261dc4c29f0541e22793aa0579932",
+    "sizeBytes": 3968811,
     "changelog": [
-      "Much faster playlist loading and search",
-      "New TV Guide tab",
-      "Channels come back by themselves when a stream stops",
-      "Smaller, easier login page",
-      "TV view now fits phone screens"
+      "Channels now play in a small window, with their TV guide below",
+      "New TV Guide design with a day picker",
+      "Clear message when a channel isn't working"
     ],
-    "releasedAt": "2026-12-28"
+    "releasedAt": "2026-12-30"
   }
 }
